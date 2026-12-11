@@ -1,175 +1,7 @@
 {
  "source": "jetro",
- "fetched_at": "2026-12-08T16:09:16+09:00",
+ "fetched_at": "2026-12-11T19:56:49+09:00",
  "items": [
-  {
-   "id": "jetro:/events/gum/42fcdac2579e8931.html",
-   "category": "matching",
-   "title": "海外バイヤーとのマッチング商談会「群馬県産食品輸出商談会」（サプライヤー募集）",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/gum/42fcdac2579e8931.html",
-   "region": "群馬県",
-   "start_date": "2027-02-03",
-   "end_date": "2027-02-05",
-   "deadline": null,
-   "location": "群馬",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "海外バイヤーとのマッチング商談会「群馬県産食品輸出商談会」（サプライヤー募集） 展示会・商談会 群馬 2027年02月03日 ～2027年02月05日"
-  },
-  {
-   "id": "jetro:/events/tks/369ad96ced105675.html",
-   "category": "matching",
-   "title": "海外バイヤー招聘食品輸出商談会in高知・徳島",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/tks/369ad96ced105675.html",
-   "region": "徳島県",
-   "start_date": "2027-03-02",
-   "end_date": "2027-03-05",
-   "deadline": null,
-   "location": "高知市、徳島市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "海外バイヤー招聘食品輸出商談会in高知・徳島 展示会・商談会 高知市、徳島市 2027年03月02日 ～2027年03月05日"
-  },
-  {
-   "id": "jetro:/events/afg/bdb208990222de0a.html",
-   "category": "matching",
-   "title": "海外酒類バイヤー招へい商談会 in 山陰​",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/afg/bdb208990222de0a.html",
-   "region": "鳥取県",
-   "start_date": "2027-03-04",
-   "end_date": null,
-   "deadline": null,
-   "location": "鳥取県米子市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "海外酒類バイヤー招へい商談会 in 山陰​ 展示会・商談会 鳥取県米子市 2027年03月04日"
-  },
-  {
-   "id": "jetro:/events/stm/234be84084fb7c1a.html",
-   "category": "matching",
-   "title": "海外バイヤーとのマッチング商談会「埼玉産食品輸出商談会」（サプライヤー募集）",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/stm/234be84084fb7c1a.html",
-   "region": "海外",
-   "start_date": "2027-02-01",
-   "end_date": "2027-02-03",
-   "deadline": null,
-   "location": "さいたま市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "海外バイヤーとのマッチング商談会「埼玉産食品輸出商談会」（サプライヤー募集） 展示会・商談会 さいたま市 2027年02月01日 ～2027年02月03日"
-  },
-  {
-   "id": "jetro:/events/myz/d653d47cdec26e93.html",
-   "category": "matching",
-   "title": "ASEAN地域食品バイヤー招へい事業（サプライヤー募集）",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/myz/d653d47cdec26e93.html",
-   "region": "宮崎県",
-   "start_date": "2027-01-13",
-   "end_date": "2027-02-25",
-   "deadline": null,
-   "location": "宮崎",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "ASEAN地域食品バイヤー招へい事業（サプライヤー募集） 展示会・商談会 宮崎 2027年01月13日 ～2027年02月25日"
-  },
-  {
-   "id": "jetro:/events/yat/70ec02998898c915.html",
-   "category": "matching",
-   "title": "【山形県受託事業】ドイツバイヤー招へい商談会（食品・工芸品）",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/yat/70ec02998898c915.html",
-   "region": "山形県",
-   "start_date": "2027-01-19",
-   "end_date": null,
-   "deadline": null,
-   "location": "山形",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "【山形県受託事業】ドイツバイヤー招へい商談会（食品・工芸品） 展示会・商談会 山形 2027年01月19日"
-  },
-  {
-   "id": "jetro:/events/afg/a719e965be9f08d7.html",
-   "category": "matching",
-   "title": "日本産酒類海外バイヤー招へい商談会 in北海道・新潟",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/afg/a719e965be9f08d7.html",
-   "region": "新潟県",
-   "start_date": "2027-03-08",
-   "end_date": "2027-03-12",
-   "deadline": null,
-   "location": "旭川市、新潟市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "日本産酒類海外バイヤー招へい商談会 in北海道・新潟 展示会・商談会 旭川市、新潟市 2027年03月08日 ～2027年03月12日"
-  },
-  {
-   "id": "jetro:/events/kit/601daaea7309945a.html",
-   "category": "matching",
-   "title": "関門エリアにおける韓国人インバウンド客向け テストマーケティング",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/kit/601daaea7309945a.html",
-   "region": "海外",
-   "start_date": "2027-01-23",
-   "end_date": "2027-02-10",
-   "deadline": null,
-   "location": "北九州市、下関市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "関門エリアにおける韓国人インバウンド客向け テストマーケティング 展示会・商談会 北九州市、下関市 2027年01月23日 ～2027年02月10日"
-  },
   {
    "id": "jetro:/events/vho/f5b7ed7964240b29.html",
    "category": "matching",
@@ -188,8 +20,29 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "【2026年度JAPAN MALL事業連携事業】「ベトナム消費者向け販促・PRイベント」出品者募集 展示会・商談会 ベトナム・ホーチミン市 2027年01月22日 ～2027年01月24日"
+  },
+  {
+   "id": "jetro:/events/sap/dc5aa24260f88e69.html",
+   "category": "matching",
+   "title": "食品輸出商談会「国内商社マッチング2026函館」",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/sap/dc5aa24260f88e69.html",
+   "region": "海外",
+   "start_date": "2027-02-05",
+   "end_date": null,
+   "deadline": null,
+   "location": "函館",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "食品輸出商談会「国内商社マッチング2026函館」 展示会・商談会 函館 2027年02月05日"
   },
   {
    "id": "jetro:/events/wak/54a2fe49225582e2.html",
@@ -209,8 +62,197 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "国内輸出商社商談会 in和歌山【和歌山県内企業限定】 展示会・商談会 和歌山 2027年02月16日"
+  },
+  {
+   "id": "jetro:/events/stm/234be84084fb7c1a.html",
+   "category": "matching",
+   "title": "海外バイヤーとのマッチング商談会「埼玉産食品輸出商談会」（サプライヤー募集）",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/stm/234be84084fb7c1a.html",
+   "region": "海外",
+   "start_date": "2027-02-01",
+   "end_date": "2027-02-03",
+   "deadline": null,
+   "location": "さいたま市",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "海外バイヤーとのマッチング商談会「埼玉産食品輸出商談会」（サプライヤー募集） 展示会・商談会 さいたま市 2027年02月01日 ～2027年02月03日"
+  },
+  {
+   "id": "jetro:/events/pcs/387475aef0e27743.html",
+   "category": "matching",
+   "title": "第14回IWF SHANGHAI上海国際健身展（Health Wellness Fitness Expo 2027）（ジャパン・ブース）出展者募集",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/pcs/387475aef0e27743.html",
+   "region": "海外",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-14",
+   "deadline": null,
+   "location": "中国・上海",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "第14回IWF SHANGHAI上海国際健身展（Health Wellness Fitness Expo 2027）（ジャパン・ブース）出展者募集 展示会・商談会 中国・上海 2027年03月12日 ～2027年03月14日"
+  },
+  {
+   "id": "jetro:/events/yat/70ec02998898c915.html",
+   "category": "matching",
+   "title": "【山形県受託事業】ドイツバイヤー招へい商談会（食品・工芸品）",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/yat/70ec02998898c915.html",
+   "region": "山形県",
+   "start_date": "2027-01-19",
+   "end_date": null,
+   "deadline": null,
+   "location": "山形",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "【山形県受託事業】ドイツバイヤー招へい商談会（食品・工芸品） 展示会・商談会 山形 2027年01月19日"
+  },
+  {
+   "id": "jetro:/events/tks/369ad96ced105675.html",
+   "category": "matching",
+   "title": "海外バイヤー招へい食品輸出商談会 in高知・徳島",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/tks/369ad96ced105675.html",
+   "region": "徳島県",
+   "start_date": "2027-03-02",
+   "end_date": "2027-03-05",
+   "deadline": null,
+   "location": "高知市、徳島市",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "海外バイヤー招へい食品輸出商談会 in高知・徳島 展示会・商談会 高知市、徳島市 2027年03月02日 ～2027年03月05日"
+  },
+  {
+   "id": "jetro:/events/gum/42fcdac2579e8931.html",
+   "category": "matching",
+   "title": "海外バイヤーとのマッチング商談会「群馬産食品輸出商談会」（サプライヤー募集）",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/gum/42fcdac2579e8931.html",
+   "region": "群馬県",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-05",
+   "deadline": null,
+   "location": "群馬",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "海外バイヤーとのマッチング商談会「群馬産食品輸出商談会」（サプライヤー募集） 展示会・商談会 群馬 2027年02月03日 ～2027年02月05日"
+  },
+  {
+   "id": "jetro:/events/afb/2791368f95cf0c98.html",
+   "category": "matching",
+   "title": "米国・ニューヨーク「Summer Fancy Food Show 2027」ジャパンパビリオン",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/afb/2791368f95cf0c98.html",
+   "region": "海外",
+   "start_date": "2027-07-25",
+   "end_date": "2027-07-27",
+   "deadline": null,
+   "location": "米国・ニューヨーク",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "米国・ニューヨーク「Summer Fancy Food Show 2027」ジャパンパビリオン 展示会・商談会 米国・ニューヨーク 2027年07月25日 ～2027年07月27日"
+  },
+  {
+   "id": "jetro:/events/afg/bdb208990222de0a.html",
+   "category": "matching",
+   "title": "海外酒類バイヤー招へい商談会 in 山陰​",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/afg/bdb208990222de0a.html",
+   "region": "鳥取県",
+   "start_date": "2027-03-04",
+   "end_date": null,
+   "deadline": null,
+   "location": "鳥取県米子市",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "海外酒類バイヤー招へい商談会 in 山陰​ 展示会・商談会 鳥取県米子市 2027年03月04日"
+  },
+  {
+   "id": "jetro:/events/myz/d653d47cdec26e93.html",
+   "category": "matching",
+   "title": "ASEAN地域食品バイヤー招へい事業（サプライヤー募集）",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/myz/d653d47cdec26e93.html",
+   "region": "宮崎県",
+   "start_date": "2027-01-13",
+   "end_date": "2027-02-25",
+   "deadline": null,
+   "location": "宮崎",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "ASEAN地域食品バイヤー招へい事業（サプライヤー募集） 展示会・商談会 宮崎 2027年01月13日 ～2027年02月25日"
+  },
+  {
+   "id": "jetro:/events/afg/a719e965be9f08d7.html",
+   "category": "matching",
+   "title": "日本産酒類海外バイヤー招へい商談会 in北海道・新潟",
+   "organizer": "JETRO（日本貿易振興機構）",
+   "url": "https://www.jetro.go.jp/events/afg/a719e965be9f08d7.html",
+   "region": "新潟県",
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-12",
+   "deadline": null,
+   "location": "旭川市、新潟市",
+   "amount": null,
+   "tags": [
+    "展示会・商談会"
+   ],
+   "summary": "受付状況: 申し込み受付中",
+   "status": "open",
+   "source": "jetro",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
+   "_match_text": "日本産酒類海外バイヤー招へい商談会 in北海道・新潟 展示会・商談会 旭川市、新潟市 2027年03月08日 ～2027年03月12日"
   },
   {
    "id": "jetro:/events/odd/a06ed13f6d1b0dc7.html",
@@ -231,30 +273,8 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "ラオス農業・グリーン分野ミッション 展示会・商談会 海外現地視察(ミッション) ラオス（首都ビエンチャン、チャムパサック県パクセー市およびボラベン高原、同近郊地域） 2027年01月26日 ～2027年01月29日"
-  },
-  {
-   "id": "jetro:/events/odd/387fe5117e493794.html",
-   "category": "matching",
-   "title": "エクアドル農業・水産業（資機材・フードテック等）市場開拓ビジネスミッション",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/odd/387fe5117e493794.html",
-   "region": "海外",
-   "start_date": "2027-02-22",
-   "end_date": "2027-02-26",
-   "deadline": null,
-   "location": "エクアドル（首都キト、グアヤキル、同近郊地域）",
-   "amount": null,
-   "tags": [
-    "展示会・商談会",
-    "海外現地視察(ミッション)"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
-   "_match_text": "エクアドル農業・水産業（資機材・フードテック等）市場開拓ビジネスミッション 展示会・商談会 海外現地視察(ミッション) エクアドル（首都キト、グアヤキル、同近郊地域） 2027年02月22日 ～2027年02月26日"
   },
   {
    "id": "jetro:/events/dnb/771b08b47ffe7841.html",
@@ -274,7 +294,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "【JAPAN MALL事業】中国消費者向け販促・PRイベントにおける「KOL・KOCアフィリエイト」、「共同購入アプリ（快団団）」活用事業 展示会・商談会 中国・上海 2026年08月01日 ～2027年02月28日"
   },
   {
@@ -295,7 +315,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "【2026年度JAPAN MALL事業連携事業】「中国消費者向け販促・PRイベント」出品者募集 展示会・商談会 中国・各都市 2026年05月01日 ～2027年03月10日"
   },
   {
@@ -317,7 +337,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "2026年度Steam日本特集ページ：MADE IN JAPAN COLLECTION 展示会・商談会 オンライン開催 オンライン開催／英国・ロンドン／ドイツ・ケルン他 2026年07月17日 ～2027年03月31日"
   },
   {
@@ -340,7 +360,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "2026年度【Central Japan】グローバル展開支援に係るメンタリング 展示会・商談会 相談会 オンライン開催 オンライン開催 2026年05月11日 ～2027年02月26日"
   },
   {
@@ -362,7 +382,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:11+09:00",
+   "fetched_at": "2026-12-11T19:56:44+09:00",
    "_match_text": "2026年度ものづくり企業向けプラットフォーム「VirtualExpo」でのグローバルマーケティング支援 ―世界のバイヤーにアプローチ！― 展示会・商談会 オンライン開催 世界各国・地域（登録バイヤーの50％以上が欧州） 2026年04月01日 ～2027年03月31日"
   },
   {
@@ -385,7 +405,7 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年4月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Sirha 2027 農林水産物・食品 農林水産物・食品 農林水産物・食品 フランス（リヨン） 公式サイト 海外 輸出 出展"
   },
   {
@@ -408,7 +428,7 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年6月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "BIOFACH 2027 農林水産物・食品 農林水産物・食品 農林水産物・食品 ドイツ（ニュルンベル） 公式サイト 海外 輸出 出展"
   },
   {
@@ -431,7 +451,7 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年5月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Natural Products Expo West 2027 農林水産物・食品 農林水産物・食品 農林水産物・食品 米国（アナハイム） 公式サイト 海外 輸出 出展"
   },
   {
@@ -454,7 +474,7 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年7月頃",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Seafood Expo North America 2027 農林水産物・食品 農林水産物・食品 農林水産物・食品 米国（ボストン） 公式サイト 海外 輸出 出展"
   },
   {
@@ -477,7 +497,7 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年9月末",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Gulfood 2027 農林水産物・食品 農林水産物・食品 農林水産物・食品 アラブ首長国連邦（ドバイ） 公式サイト 海外 輸出 出展"
   },
   {
@@ -493,14 +513,14 @@
    "location": "フランス（パリ）",
    "amount": null,
    "tags": [
-    "BtoB",
+    "デザイン（日用品）",
     "海外展開",
-    "デザイン（日用品）"
+    "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年5月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Maison＆Objet Paris 2027年1月展 デザイン（日用品） デザイン（日用品） デザイン（日用品） フランス（パリ） 公式サイト 海外 輸出 出展"
   },
   {
@@ -516,14 +536,14 @@
    "location": "UAE（ドバイ）",
    "amount": null,
    "tags": [
-    "海外展開",
     "ライフサイエンス",
+    "海外展開",
     "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年8月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "WHX Dubai 2027 ライフサイエンス ライフサイエンス ライフサイエンス UAE（ドバイ） 公式サイト 海外 輸出 出展"
   },
   {
@@ -539,14 +559,14 @@
    "location": "中国（重慶）",
    "amount": null,
    "tags": [
-    "海外展開",
     "ライフサイエンス",
+    "海外展開",
     "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年8月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "中国（重慶）老年産業博覧会 ライフサイエンス ライフサイエンス ライフサイエンス 中国（重慶） - 海外 輸出 出展"
   },
   {
@@ -562,14 +582,14 @@
    "location": "中国（成都）",
    "amount": null,
    "tags": [
-    "海外展開",
     "ライフサイエンス",
+    "海外展開",
     "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年12月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "成都国際養老服務業博覧会 ライフサイエンス ライフサイエンス ライフサイエンス 中国（成都） - 海外 輸出 出展"
   },
   {
@@ -585,14 +605,14 @@
    "location": "イタリア（ミラノ）",
    "amount": null,
    "tags": [
-    "ファッション・繊維",
     "海外展開",
+    "ファッション・繊維",
     "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年8月（予定）",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "Milano Unica 2028SS ファッション・繊維 ファッション・繊維 ファッション・繊維 イタリア（ミラノ） 公式サイト 海外 輸出 出展"
   },
   {
@@ -608,14 +628,14 @@
    "location": "ラスベガス（北米）",
    "amount": null,
    "tags": [
-    "BtoB",
     "海外展開",
-    "イノベーション"
+    "イノベーション",
+    "BtoB"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年6月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-08T16:09:13+09:00",
+   "fetched_at": "2026-12-11T19:56:46+09:00",
    "_match_text": "CES2027 イノベーション イノベーション イノベーション ラスベガス（北米） 公式サイト 海外 輸出 出展"
   }
  ]
