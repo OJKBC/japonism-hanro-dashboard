@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T10:49:30+09:00",
- "count": 39,
+ "updated_at": "2027-01-01T11:00:18+09:00",
+ "count": 37,
  "items": [
   {
    "id": "jetro:/events/dne/f24e171d8d194e0c.html",
@@ -21,7 +21,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
+   "fetched_at": "2027-01-01T10:59:56+09:00",
    "match_score": 15,
    "match_reasons": [
     "展示会",
@@ -109,7 +109,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
+   "fetched_at": "2027-01-01T10:59:56+09:00",
    "match_score": 8,
    "match_reasons": [
     "展示会",
@@ -187,7 +187,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
+   "fetched_at": "2027-01-01T10:59:56+09:00",
    "match_score": 11,
    "match_reasons": [
     "展示会",
@@ -357,7 +357,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -457,7 +457,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 5,
    "match_reasons": [
     "販路開拓"
@@ -483,7 +483,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -510,7 +510,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -537,7 +537,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -564,7 +564,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -618,7 +618,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 14,
    "match_reasons": [
     "販路開拓",
@@ -647,7 +647,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -674,7 +674,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -701,39 +701,13 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
     "商談会"
    ],
    "first_seen": "2026-09-04"
-  },
-  {
-   "id": "jetro:/events/dnb/771b08b47ffe7841.html",
-   "category": "matching",
-   "title": "【JAPAN MALL事業】中国消費者向け販促・PRイベントにおける「KOL・KOCアフィリエイト」、「共同購入アプリ（快団団）」活用事業",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/dnb/771b08b47ffe7841.html",
-   "region": "海外",
-   "start_date": "2026-08-01",
-   "end_date": "2027-02-28",
-   "deadline": null,
-   "location": "中国・上海",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
-   "match_score": 8,
-   "match_reasons": [
-    "展示会",
-    "商談会"
-   ],
-   "first_seen": "2026-08-18"
   },
   {
    "id": "tokyo_kosha:-topics-matching2026-link_matching2026_3-01-html",
@@ -754,7 +728,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -781,7 +755,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -808,7 +782,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -836,39 +810,13 @@
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年6月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:11+09:00",
+   "fetched_at": "2027-01-01T10:59:59+09:00",
    "match_score": 8,
    "match_reasons": [
     "出展",
     "輸出"
    ],
    "first_seen": "2026-07-23"
-  },
-  {
-   "id": "jetro:/events/dnb/29d302b9414f54f5.html",
-   "category": "matching",
-   "title": "【2026年度JAPAN MALL事業連携事業】「中国消費者向け販促・PRイベント」出品者募集",
-   "organizer": "JETRO（日本貿易振興機構）",
-   "url": "https://www.jetro.go.jp/events/dnb/29d302b9414f54f5.html",
-   "region": "海外",
-   "start_date": "2026-05-01",
-   "end_date": "2027-03-10",
-   "deadline": null,
-   "location": "中国・各都市",
-   "amount": null,
-   "tags": [
-    "展示会・商談会"
-   ],
-   "summary": "受付状況: 申し込み受付中",
-   "status": "open",
-   "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
-   "match_score": 8,
-   "match_reasons": [
-    "展示会",
-    "商談会"
-   ],
-   "first_seen": "2026-07-15"
   },
   {
    "id": "jetro:/events/hmm/f71b30f5838d6f09.html",
@@ -890,7 +838,7 @@
    "summary": "受付状況: 申し込み受付中",
    "status": "open",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:08+09:00",
+   "fetched_at": "2027-01-01T10:59:56+09:00",
    "match_score": 8,
    "match_reasons": [
     "展示会",
@@ -911,14 +859,14 @@
    "location": "フランス（パリ）",
    "amount": null,
    "tags": [
+    "デザイン（日用品）",
     "BtoB",
-    "海外展開",
-    "デザイン（日用品）"
+    "海外展開"
    ],
    "summary": "ジェトロ出展支援（ジャパンパビリオン等）。募集開始時期: 2026年5月",
    "status": "unknown",
    "source": "jetro",
-   "fetched_at": "2026-12-31T10:49:11+09:00",
+   "fetched_at": "2027-01-01T10:59:59+09:00",
    "match_score": 12,
    "match_reasons": [
     "出展",
@@ -949,7 +897,7 @@
    "summary": "日本最大級の化粧品総合展。[国際]化粧品展には化粧品・美容雑貨の最終製品が集まり、小売・EC・免税店等のバイヤーが来場。",
    "status": "open",
    "source": "curated",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 13,
    "match_reasons": [
     "免税",
@@ -980,7 +928,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 8,
    "match_reasons": [
     "販路開拓",
@@ -1007,7 +955,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -1034,7 +982,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
@@ -1061,7 +1009,7 @@
    "summary": "東京都中小企業振興公社の販路開拓・マッチング支援です。対象条件はリンク先で確認してください。",
    "status": "open",
    "source": "tokyo_kosha",
-   "fetched_at": "2026-12-31T10:49:30+09:00",
+   "fetched_at": "2027-01-01T11:00:18+09:00",
    "match_score": 6,
    "match_reasons": [
     "販路開拓",
